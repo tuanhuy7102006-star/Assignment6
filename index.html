@@ -29,4 +29,18 @@
           <label>Contact Email* <input type="email" name="email" required></label>
           <label>Date of Birth* <input type="date" name="dob" required></label>
         </fieldset>
-        
+        <fieldset>
+          <legend>Address</legend>
+          <label>Street Address* <input type="text" name="street" required></label>
+          <label>City* <input type="text" name="city" required></label>
+          <label>Province*
+            <select name="province" required>
+              <option value="">Select</option>
+              <option>Ontario</option><option>Quebec</option><option>Alberta</option>
+              <option>British Columbia</option><option>Manitoba</option><option>Saskatchewan</option>
+              <option>Nova Scotia</option><option>New Brunswick</option><option>Newfoundland and Labrador</option>
+            </select>
+          </label>
+          <label>Postal Code* <input type="text" name="postal" required></label>
+          <label>Phone Number* <input type="tel" name="phone" required></label>
+        </fieldset>

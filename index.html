@@ -44,3 +44,21 @@
           <label>Postal Code* <input type="text" name="postal" required></label>
           <label>Phone Number* <input type="tel" name="phone" required></label>
         </fieldset>
+                <fieldset>
+          <legend>Course Selection</legend>
+          <p>Session*</p>
+          <label><input type="radio" name="session" value="evening" required> Evening</label>
+          <label><input type="radio" name="session" value="weekend" required> Weekend</label>
+
+          <label>Course*
+            <select name="course" required>
+              <option value="">Select a course</option>
+              <option>Advanced Python - ITCC 353</option>
+              <option>Java Advanced - ITCC 118</option>
+              <option>Fundamentals of Cloud Computing - ITCC 630</option>
+              <option>Introduction to Project JavaScript - ITCC 138</option>
+              <option>Programming in C - ITCC 229</option>
+              <option>Web Design for Mobile Applications - ITCC 182</option>
+            </select>
+          </label>
+        </fieldset>
